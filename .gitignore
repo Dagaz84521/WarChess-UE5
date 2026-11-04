@@ -28,3 +28,9 @@ Thumbs.db
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local debug tools must never be committed (including their UE entry points).
+/Tools/MovementDebugger/
+/Tools/LocalDebug/
+/Source/WarChess/Private/LocalDebug/
+/Source/WarChess/Private/Tests/MovementDebugSession.cpp

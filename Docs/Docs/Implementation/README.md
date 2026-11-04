@@ -1,9 +1,10 @@
-# 原型实现记录
+# 实现记录
 
-这里维护 TypeScript 原型的接口、当前行为、示例、验证信息及实现边界。文档由原先混合在 Subsystems 中的内容迁入，保留既有讨论；未决事项不是已确定的正式规则。
+这里维护 TypeScript 原型与 UE C++ 的接口、当前行为、示例、验证信息及实现边界。部分文档由原先混合在 Subsystems 中的内容迁入，保留既有讨论；未决事项不是已确定的正式规则。
 
 | 记录 | 内容 |
 | --- | --- |
+| [UE 单位属性实现](单位属性实现.md) | 数值型与资源型 Attribute、AttributeSet 基类、九项规则属性及 Unit 接入。 |
 | [单位与 Model](Prototype/单位与Model实现.md) | 三个 Set、归属、公共基类与原型状态。 |
 | [属性与伤害](Prototype/属性与伤害实现.md) | Attribute 接口、Modifier、Health、CauseDamage 与已有数值约束。 |
 | [伤害结算实现](Prototype/伤害结算实现.md) | 接入完整 12 Hook 后的判定输入、阶段权限、真实扣血与兼容边界。 |
