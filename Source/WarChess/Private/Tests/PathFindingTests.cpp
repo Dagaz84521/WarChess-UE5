@@ -3,8 +3,8 @@
 #include "Misc/AutomationTest.h"
 #include "Board/Board.h"
 #include "Grid/HexGridDataAsset.h"
-#include "PathFinding/PathFinding.h"
-#include "Rules/MoveRule.h"
+#include "Movement/PathFinding.h"
+#include "Movement/MoveRule.h"
 
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(FPathFindingBreadthFirstTest, "WarChess.PathFinding.UnitCostRange",
     EAutomationTestFlags::EditorContext | EAutomationTestFlags::EngineFilter)

@@ -2,7 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "Movement/MoveTypes.h"
-#include "PathFinding/MoveRangeResult.h"
+#include "Movement/MoveRangeResult.h"
 #include "Templates/Function.h"
 
 enum class EMoveRangeSearchStatus : uint8

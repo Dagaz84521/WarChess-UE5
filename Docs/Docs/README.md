@@ -39,6 +39,8 @@
   - [ADR-008 Board 对象与静态动态数据分离（已确定）](Architecture/Decisions/ADR-008-Board对象与静态动态数据分离.md)
   - [ADR-009 MVP 单位费用移动采用 BFS（已被替代）](Architecture/Decisions/ADR-009-MVP单位费用移动采用BFS.md)
   - [ADR-010 寻路算法确定（已确定）](Architecture/Decisions/ADR-010-寻路算法确定.md)
+  - [ADR-011 领域 API 与可调度 CMD 执行机制（Codex版，草案 / Proposed）](Architecture/Decisions/ADR-011-领域API与可调度CMD执行机制-Codex版.md)
+  - [ADR-011 CMD 执行与结算边界（草案，DSH 版）](Architecture/Decisions/ADR-011-CMD执行与结算边界-DSH版.md)
   - [ADR-005 伤害结算流程（Codex 讨论版，归档草案）](Architecture/Archive/Decisions/ADR-005-伤害结算流程-Codex版.md)
 - 使用案例：
   - [01 实现一个火球术](Examples/01-实现一个火球术.md)
@@ -70,7 +72,7 @@
 | 已确定 | 设计方向已经确定，但不代表代码已经实现。 |
 | 已实现 | 代码已经实现，且文档与当前实现保持一致。 |
 
-子系统文档描述职责与当前边界，不以篇目存在代表完整实现。ADR-001 至 ADR-003、ADR-005 至 ADR-007 记录已确定决策，ADR-004 仍为草案。ADR-007 于 2026-10-27 确认移动系统与寻路算法解耦：一次预算搜索生成最短路径树，由 MoveContext 缓存，移动范围显示与路径恢复共享该结果；已有 A* 保留为独立单目标能力。具体接口、未决选型及迁移验证继续按文档待办推进。ADR-005「伤害结算流程」于 2026-10-23 确认采用 DSH 修订版，以 Decisions 下不带版本后缀的文件作为正式记录；Codex 讨论版保留在 Archive/Decisions 供历史对照。ADR-006 于 2026-10-24 确认公共 Hook 统一派发与 Model 自主判断，当前原型尚待迁移。架构决策已确定不表示接口已定稿或实现已完成；原型接口与验证信息见 Implementation，需依据正式 ADR 另行核对实现差异。
+子系统文档描述职责与当前边界，不以篇目存在代表完整实现。ADR-001 至 ADR-003、ADR-005 至 ADR-008、ADR-010 记录已确定决策，ADR-004 与 ADR-011 仍为草案。ADR-007 于 2026-10-27 确认移动系统与寻路算法解耦：一次预算搜索生成最短路径树，由 MoveContext 缓存，移动范围显示与路径恢复共享该结果；已有 A* 保留为独立单目标能力。具体接口、未决选型及迁移验证继续按文档待办推进。ADR-005「伤害结算流程」于 2026-10-23 确认采用 DSH 修订版，以 Decisions 下不带版本后缀的文件作为正式记录；Codex 讨论版保留在 Archive/Decisions 供历史对照。ADR-006 于 2026-10-24 确认公共 Hook 统一派发与 Model 自主判断，当前原型尚待迁移。架构决策已确定不表示接口已定稿或实现已完成；原型接口与验证信息见 Implementation，需依据正式 ADR 另行核对实现差异。
 
 ## 文档维护约定
 

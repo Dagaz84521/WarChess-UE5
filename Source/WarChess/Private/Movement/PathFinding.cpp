@@ -1,4 +1,4 @@
-#include "PathFinding/PathFinding.h"
+#include "Movement/PathFinding.h"
 
 EMoveRangeSearchStatus FPathFinding::FindReachable(
     const FHexCoord& Start,

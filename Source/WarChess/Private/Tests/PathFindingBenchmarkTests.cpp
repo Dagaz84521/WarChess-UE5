@@ -8,8 +8,8 @@
 #include "HAL/PlatformTime.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
-#include "PathFinding/PathFinding.h"
-#include "Rules/MoveRule.h"
+#include "Movement/PathFinding.h"
+#include "Movement/MoveRule.h"
 #include "Serialization/JsonSerializer.h"
 #include "Serialization/JsonWriter.h"
 

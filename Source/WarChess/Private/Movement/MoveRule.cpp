@@ -1,4 +1,4 @@
-#include "Rules/MoveRule.h"
+#include "Movement/MoveRule.h"
 
 #include "Board/Board.h"
 

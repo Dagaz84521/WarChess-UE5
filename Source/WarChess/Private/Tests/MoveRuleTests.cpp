@@ -3,7 +3,7 @@
 #include "Misc/AutomationTest.h"
 #include "Board/Board.h"
 #include "Grid/HexGridDataAsset.h"
-#include "Rules/MoveRule.h"
+#include "Movement/MoveRule.h"
 
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(FMoveRuleMovementTest, "WarChess.MoveRule.Movement",
     EAutomationTestFlags::EditorContext | EAutomationTestFlags::EngineFilter)
