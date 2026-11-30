@@ -40,6 +40,7 @@
 | [ADR-010](Architecture/Decisions/ADR-010-寻路算法确定.md) | 寻路算法确定（预算桶式 Dijkstra） | 已确定 |
 | [ADR-011](Architecture/Decisions/ADR-011-反击流程.md) | 反击作为战斗的流程 | 已确定 |
 | [ADR-012](Architecture/Decisions/ADR-012-属性确认.md) | 角色属性确认（九项核心属性与资源划分） | 已确定 |
+| [ADR-013](Architecture/Decisions/ADR-013-伤害计算与施加分离.md) | 伤害计算与施加分离 | 已确定 |
 
 ---
 
