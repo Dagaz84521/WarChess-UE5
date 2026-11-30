@@ -11,6 +11,7 @@
 | Attribute | [单位属性实现](Attribute/单位属性实现.md) | `FNumericAttribute`、`FResourceAttribute`、`FAttributeSet`、`FWarChessAttributeSet`、`FUnit` | `WarChess.Attributes` |
 | Commands | [移动命令与朝向](Commands/MovementCMD实现.md) | `FMovementCMD`、`EHexDirection` | `WarChess.MovementCMD` |
 | Commands | [数值属性命令](Commands/AttributeCMD实现.md) | `FAttributeCMD` | `WarChess.AttributeCMD` |
+| Damage | [伤害计算器实现](Damage/DamageCalculator实现.md) | `FDamageCalculator`、`FDamageCalcRequest`、`FDamageCalcResult` | `WarChess.DamageCalculator` |
 
 ## 历史原型记录
 
